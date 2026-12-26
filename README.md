@@ -1,8 +1,6 @@
 # Yo, wassup! 👋
 
-Я Владимир. Пишу бэкенд на **Python** с **Django** и **FastAPI**.
-
-Проектирую API, работаю с базами данных и пишу тесты. Ещё интересуюсь DevOps и учусь разворачивать и обновлять приложения на сервере.
+Я пишу бэкенд на **Python** с **Django** и **FastAPI**.
 
 [![Telegram](https://img.shields.io/badge/Telegram-1676A8?style=flat-square&logo=telegram&logoColor=white)](https://t.me/vokich17)
 [![Email](https://img.shields.io/badge/Email-B53629?style=flat-square&logo=gmail&logoColor=white)](mailto:danger.sous42@gmail.com)
@@ -12,7 +10,7 @@
 
 ### [ЗнайПДД](https://github.com/Vokich/ZnaiPdd) · [Открыть сайт](https://знайпдд.рф/)
 
-Региональный проект центра «Приоритет» для ребят от 8 до 18 лет. На сайте можно выучить дорожные знаки и пройти тест всем классом. Учитель запускает занятие, ученики подключаются по коду или QR-коду, а после завершения теста видят свои результаты.
+Региональный проект центра «Приоритет» для детей от 8 до 18 лет. На сайте можно выучить дорожные знаки и пройти тест всем классом. Учитель запускает занятие, ученики подключаются по коду или QR-коду, а после завершения теста видят свои результаты.
 
 ### [Зелёные маршруты Липецка](https://github.com/Vokich/green-routes-lipetsk) · [Открыть сайт](https://greenlipetsk.pythonanywhere.com/)
 
